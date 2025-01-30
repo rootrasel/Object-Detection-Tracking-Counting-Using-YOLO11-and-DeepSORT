@@ -7,6 +7,8 @@ import os
 
 from model import Net
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(description="Train on market1501")
 parser.add_argument("--data-dir", default='data', type=str)
 parser.add_argument("--no-cuda", action="store_true")
